@@ -1,0 +1,64 @@
+{"level":"info","service":"kurs-backend","addr":":8080","time":"2026-03-31T18:05:40.6452067+03:00","message":"server starting"}
+{"level":"warn","service":"kurs-backend","method":"GET","path":"/","status":404,"bytes":19,"dur_ms":0,"remote_ip":"[::1]:64446","request_id":"WIN-NRAG1H49QNI/GuDTB8VVI5-000001","time":"2026-03-31T18:12:51.248233+03:00","message":"request"}
+{"level":"warn","service":"kurs-backend","method":"GET","path":"/favicon.ico","status":404,"bytes":19,"dur_ms":0,"remote_ip":"[::1]:64446","request_id":"WIN-NRAG1H49QNI/GuDTB8VVI5-000002","time":"2026-03-31T18:12:51.3517527+03:00","message":"request"}
+{"level":"warn","service":"kurs-backend","method":"GET","path":"/favicon.ico","status":404,"bytes":19,"dur_ms":0,"remote_ip":"[::1]:61336","request_id":"WIN-NRAG1H49QNI/GuDTB8VVI5-000003","time":"2026-03-31T18:12:51.3523969+03:00","message":"request"}
+{"level":"info","service":"kurs-backend","time":"2026-03-31T18:13:30.7026971+03:00","message":"server shutting down"}
+{"level":"info","service":"kurs-backend","addr":":8080","time":"2026-03-31T18:14:45.085385+03:00","message":"server starting"}
+{"level":"info","service":"kurs-backend","method":"GET","path":"/","status":200,"bytes":11149,"dur_ms":46,"remote_ip":"[::1]:50270","request_id":"WIN-NRAG1H49QNI/p8AWKcplPL-000001","time":"2026-03-31T18:14:53.7967773+03:00","message":"request"}
+{"level":"info","service":"kurs-backend","method":"GET","path":"/messages","status":200,"bytes":3,"dur_ms":0,"remote_ip":"[::1]:50270","request_id":"WIN-NRAG1H49QNI/p8AWKcplPL-000002","time":"2026-03-31T18:14:53.8118809+03:00","message":"request"}
+{"level":"info","service":"kurs-backend","id":1774970098469147000,"text_len":10,"time":"2026-03-31T18:14:58.4698784+03:00","message":"message saved"}
+{"level":"info","service":"kurs-backend","method":"POST","path":"/messages","status":201,"bytes":90,"dur_ms":1,"remote_ip":"[::1]:50270","request_id":"WIN-NRAG1H49QNI/p8AWKcplPL-000003","time":"2026-03-31T18:14:58.4698784+03:00","message":"request"}
+{"level":"info","service":"kurs-backend","method":"GET","path":"/messages","status":200,"bytes":92,"dur_ms":0,"remote_ip":"[::1]:50270","request_id":"WIN-NRAG1H49QNI/p8AWKcplPL-000004","time":"2026-03-31T18:14:58.474445+03:00","message":"request"}
+{"level":"info","service":"kurs-backend","id":1774970100687159800,"text_len":10,"time":"2026-03-31T18:15:00.6876887+03:00","message":"message saved"}
+{"level":"info","service":"kurs-backend","method":"POST","path":"/messages","status":201,"bytes":91,"dur_ms":1,"remote_ip":"[::1]:50270","request_id":"WIN-NRAG1H49QNI/p8AWKcplPL-000005","time":"2026-03-31T18:15:00.6882467+03:00","message":"request"}
+{"level":"info","service":"kurs-backend","method":"GET","path":"/messages","status":200,"bytes":183,"dur_ms":0,"remote_ip":"[::1]:50270","request_id":"WIN-NRAG1H49QNI/p8AWKcplPL-000006","time":"2026-03-31T18:15:00.6921073+03:00","message":"request"}
+{"level":"info","service":"kurs-backend","id":1774970102902332100,"text_len":12,"time":"2026-03-31T18:15:02.9032519+03:00","message":"message saved"}
+{"level":"info","service":"kurs-backend","method":"POST","path":"/messages","status":201,"bytes":93,"dur_ms":0,"remote_ip":"[::1]:50270","request_id":"WIN-NRAG1H49QNI/p8AWKcplPL-000007","time":"2026-03-31T18:15:02.9032519+03:00","message":"request"}
+{"level":"info","service":"kurs-backend","method":"GET","path":"/messages","status":200,"bytes":276,"dur_ms":0,"remote_ip":"[::1]:50270","request_id":"WIN-NRAG1H49QNI/p8AWKcplPL-000008","time":"2026-03-31T18:15:02.9072273+03:00","message":"request"}
+{"level":"info","service":"kurs-backend","time":"2026-03-31T18:16:41.4655659+03:00","message":"server shutting down"}
+2026/03/31 18:16:49.325439 server starting on :8080
+2026/03/31 18:16:53.267362 GET / 304 0B 0ms
+2026/03/31 18:16:53.290101 GET /messages 200 276B 2ms
+2026/03/31 18:16:54.806936 GET / 304 0B 7ms
+2026/03/31 18:16:54.826433 GET /messages 200 276B 0ms
+2026/03/31 18:16:55.085290 GET / 304 0B 4ms
+2026/03/31 18:16:55.101184 GET /messages 200 276B 0ms
+2026/03/31 18:16:55.307117 GET / 304 0B 9ms
+2026/03/31 18:16:55.325453 GET /messages 200 276B 0ms
+2026/03/31 18:16:55.514686 GET / 304 0B 0ms
+2026/03/31 18:16:55.544963 GET /messages 200 276B 0ms
+2026/03/31 18:16:55.741190 GET / 304 0B 8ms
+2026/03/31 18:16:55.758053 GET /messages 200 276B 4ms
+2026/03/31 18:16:55.975586 GET / 304 0B 0ms
+2026/03/31 18:16:55.993648 GET /messages 200 276B 0ms
+2026/03/31 18:16:56.189438 GET / 304 0B 7ms
+2026/03/31 18:16:56.208735 GET /messages 200 276B 0ms
+2026/03/31 18:16:59.070258 message saved id=1774970219070258200 text_len=6
+2026/03/31 18:16:59.070918 POST /messages 201 87B 0ms
+2026/03/31 18:16:59.074485 GET /messages 200 363B 0ms
+server starting on :8080
+GET /messages
+POST /messages
+GET /messages
+server starting on :8080
+listen tcp :8080: bind: Only one usage of each socket address (protocol/network address/port) is normally permitted.
+server starting on :8080
+GET /
+POST /messages
+GET /
+GET /
+GET /
+GET /
+GET /
+GET /health
+server starting on :8080
+GET /
+POST /messages
+GET /
+POST /messages
+GET /
+POST /messages
+GET /
+GET /
+GET /
+GET /
